@@ -2,6 +2,9 @@
 Changelog for package examples_rclpy_minimal_action_server
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 0.22.1 (2026-10-23)
 -------------------
 * Deleted server_not_composable example from examples_rclpy_minimal_action_server (`#472 <https://github.com/ros2/examples/issues/472>`_)

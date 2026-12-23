@@ -2,6 +2,9 @@
 Changelog for package examples_rclcpp_minimal_action_client
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 0.22.1 (2026-10-23)
 -------------------
 * Remove non-composable action client examples (`#465 <https://github.com/ros2/examples/issues/465>`_)

@@ -2,6 +2,9 @@
 Changelog for package examples_rclcpp_minimal_subscriber
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 0.22.1 (2026-10-23)
 -------------------
 * feat: Removed MinimalSubscriberWithTopicStatistics example (`#476 <https://github.com/ros2/examples/issues/476>`_)

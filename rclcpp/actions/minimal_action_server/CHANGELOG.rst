@@ -2,6 +2,9 @@
 Changelog for package examples_rclcpp_minimal_action_server
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 0.22.1 (2026-10-23)
 -------------------
 * Deleted not_composable example from examples_rclcpp_minimal_action_server (`#474 <https://github.com/ros2/examples/issues/474>`_)
